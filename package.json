@@ -1,0 +1,13 @@
+{
+  "name": "inland-water-support",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
